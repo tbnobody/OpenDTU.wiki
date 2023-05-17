@@ -15,3 +15,5 @@ Please also see [#926](/tbnobody/OpenDTU/issues/926)
 ### Q: OpenDTU does not build: "error: 'bad_alloc' was not declared in this scope"
 
 A: The exact reason is not known. But it helps to delete the `~/.platformio/` folder.
+
+Please also see [#719](/tbnobody/OpenDTU/issues/719)
