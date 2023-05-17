@@ -1,3 +1,7 @@
+### Q: Is it possible to reset the yield total value?
+
+A: The yield total value comes directly out of the inverter. (Currently) there is no way to reset or change this value. Please consider it as the total kilometer counter in a car. On the other hand it's possible to add a yield offset to each inverter. This can be set up in the inverter properties (**Settings** --> **Inverters** --> **Click on the pen icon**)
+
 ### Q: OpenDTU shows wrong/unrealistic or just missing values
 
 A: This is most likely the case because two DTUs are querying the same inverter. This is a not supported behavior and can lead to unexpected effects. Only one DTU is allowed to query a specific inverter.
