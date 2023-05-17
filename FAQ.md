@@ -1,3 +1,9 @@
+### Q: OpenDTU shows wrong/unrealistic or just missing values
+
+A: This is most likely the case because two DTUs are querying the same inverter. This is a not supported behavior and can lead to unexpected effects. Only one DTU is allowed to query a specific inverter.
+
+Please also see [#831](/tbnobody/OpenDTU/issues/831), [#727](/tbnobody/OpenDTU/issues/727)
+
 ### Q: With HMS-2000 the reactive power shows unrealistic value 6.553,5
 
 A: This seems to be a issue with inverter Firmware 1.0.14. It contains a calculation mistake. 
