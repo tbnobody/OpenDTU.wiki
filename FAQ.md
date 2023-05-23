@@ -1,3 +1,9 @@
+### Q: After a firmwware update some new features do not appear in the web interface
+
+A: Make sure you reloaded the webinterface after the firmware update. This can be achieved, depending on your browser, by pressing either F5, CTRL+F5 or just by clicking on the reload button.
+
+***
+
 ### Q: A set up inverter does not appear in the live view
 
 A: Double check whether the inverter type in **Settings** --> **Inverter** reflects your type or if it's unknown. If it's unknown it will not appear in the live view and you most likely inserted a invalid serial number.
