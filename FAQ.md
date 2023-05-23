@@ -1,3 +1,9 @@
+### Q: A set up inverter does not appear in the live view
+
+A: Double whether the inverter type in **Settings** --> **Inverter** reflects your type or if it's unknown. If it's unknown it will not appear in the live view and you most likely inserted a invalid serial number.
+
+***
+
 ### Q: Is it possible to reset the yield total value?
 
 A: The yield total value comes directly out of the inverter. (Currently) there is no way to reset or change this value. Please consider it as the total kilometer counter in a car. On the other hand it's possible to add a yield offset to each inverter. This can be set up in the inverter properties (**Settings** --> **Inverters** --> **Click on the pen icon**)
