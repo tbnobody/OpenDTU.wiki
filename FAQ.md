@@ -1,3 +1,19 @@
+### Q: How to observe the ESP32 boot process by looking at the serial console?
+
+A: The serial console which is shown in the WebUI does not show the whole boot process and also not several very critical errors. (Just because in such moments the TCP connection is also interrupted). There are several ways to look at the serial console.
+* If you are using Windows and installed a pre-compiled .bin file you can use e.g. [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+  * Download the putty.exe file and run it. 
+  * Enter the correct serial port (e.g. COM3) and the right baud rate: 115200
+
+    ![image](https://github.com/tbnobody/OpenDTU/assets/1753222/03a97d79-3507-4406-874b-8571da70f6a7)
+  * Then press "Open"
+
+* If you are compiling the source by yourself using VS Code you can just press the "Serial Monitor" button in the status bar
+    
+    ![image](https://github.com/tbnobody/OpenDTU/assets/1753222/f9472b7d-8854-4b74-8e11-7de927ed1c18)
+
+***
+
 ### Q: After a firmwware update some new features do not appear in the web interface
 
 A: Make sure you reloaded the webinterface after the firmware update. This can be achieved, depending on your browser, by pressing either F5, CTRL+F5 or just by clicking on the reload button.
