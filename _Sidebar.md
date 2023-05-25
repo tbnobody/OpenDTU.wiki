@@ -22,6 +22,11 @@
 * [[Displays|Displays]]
 * [[LEDs|LEDs]]
 
+## Software
+
+* [[Live View|Live View]]
+* [[Network Settings|Network Settings]]
+
 ## Inverters
 
 * [[Inverter Overview|Inverter Overview]]
