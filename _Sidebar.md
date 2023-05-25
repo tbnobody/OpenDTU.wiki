@@ -1,3 +1,5 @@
+* [[Home|Home]]
+
 ## Basics
 
 * [[Quick Start Guide|QuickStart]]
