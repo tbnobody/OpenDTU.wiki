@@ -2,6 +2,7 @@
 
 * [[Quick Start Guide|QuickStart]]
 * [[Binary installation|Binary Installation]]
+* [[Update OpenDTU|Update OpenDTU]]
 * [[Compile OpenDTU|Compile OpenDTU]]
 * [[FAQ|FAQ]]
 * [[Builds & Examples|Builds]]
