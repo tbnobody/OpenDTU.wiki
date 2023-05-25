@@ -1,6 +1,6 @@
 ### Q: How to observe the ESP32 boot process by looking at the serial console?
 
-A: The serial console which is shown in the WebUI does not show the whole boot process and also not several very critical errors. (Just because in such moments the TCP connection is also interrupted). There are several ways to look at the serial console.
+A: The serial console which is shown in the WebUI does not show the whole boot process and also not several very critical errors. (Just because in such moments the TCP connection is also interrupted). There are several ways to look at the serial console. First of all, the ESP32 has to be connected via an USB cable to the computer.
 * If you are using Windows and installed a pre-compiled .bin file you can use e.g. [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
   * Download the putty.exe file and run it. 
   * Enter the correct serial port (e.g. COM3) and the right baud rate: 115200
