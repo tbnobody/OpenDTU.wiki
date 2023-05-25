@@ -3,7 +3,7 @@ Currently there exists only one main firmware file called `opendtu-generic.bin`.
 
 ## Initial flash procedure
 
-### Flash all in one .bin file
+### Flash all in one .factory.bin file
 
 tbd.
 
