@@ -14,6 +14,7 @@
 
 ## Hardware
 
+* [[ESP32 Modules|ESP32 Modules]]
 * [[NRF24L01+ Module|NRF24L01 Module]]
 * [[CMT2300A Module|CMT2300A Module]]
 * [[Displays|Displays]]
