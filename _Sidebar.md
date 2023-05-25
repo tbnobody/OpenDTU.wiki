@@ -29,7 +29,12 @@
 
 * [[1 Channel|HM 1 Channels]]
 * [[2 Channel|HM 2 Channels]]
+* [[4 Channel|HM 4 Channels]]
 
 ### HMS Series
+
+* [[1 Channel|HMS 1 Channels]]
+* [[2 Channel|HMS 2 Channels]]
+* [[4 Channel|HMS 4 Channels]]
 
 ### HMT Series
