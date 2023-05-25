@@ -1,7 +1,6 @@
-* [[Home|Home]]
-
 ## Basics
 
+* [[Home|Home]]
 * [[Quick Start Guide|QuickStart]]
 * [[Binary installation|Binary Installation]]
 * [[Update OpenDTU|Update OpenDTU]]
