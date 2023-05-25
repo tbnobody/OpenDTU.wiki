@@ -31,3 +31,18 @@ This list is for your convenience only, the project is not related to any of the
 
 ### Generic nRF24L01+ Module with SMA antenna
 <img src="https://github.com/tbnobody/OpenDTU/assets/1753222/9788bd8d-1260-4840-8d02-428f1ae65912" width="400">
+
+## Pin assignment
+
+The connection pins from the nRF24L01+ module to the ESP32 module can dynamically configured using [[Device Profiles|Device Profiles]] (prefered method) or at compile time.
+
+| Name in Device Profile | Pin Function | Description | Possible name(s) on PCB |
+| ---------------------- | ------------ | ----------- | -------------------- |
+| miso | Digital Output | SPI Slave Data Output | MISO |
+| mosi | Digital Input | SPI Slave Data Input | MOSI |
+| clk | Digital Input | SPI Clock | CLK, SCK |
+| irq | Digital Output | Interrupt pin | IRQ |
+| en | Digital Input | Chip Enable | EN, CE |
+| cs | Digital Input | SPI Chip Select | CS, CSN |
+|    | Power | Power Supply (1,9V - 3.6V) | VDD, VCC |
+|    | Power | Ground | VSS, GND |
