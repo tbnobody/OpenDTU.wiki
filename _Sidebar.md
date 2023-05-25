@@ -6,7 +6,7 @@
 * [[Update OpenDTU|Update OpenDTU]]
 * [[Compile OpenDTU|Compile OpenDTU]]
 * [[FAQ|FAQ]]
-* [[Builds & Examples|Builds]]
+* [[Builds & Examples|Builds & Examples]]
 
 ## Advanced
 
