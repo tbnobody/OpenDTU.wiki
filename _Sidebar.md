@@ -1,22 +1,22 @@
 ##  Basics
 
-* [Quick Start Guide](wiki/QuickStart)
-* [Binary installation](wiki/BinaryInstallation)
-* [Compile OpenDTU](wiki/CompileOpenDTU)
-* [FAQ](wiki/FAQ)
-* [Builds & Examples](wiki/Builds)
+* [[Quick Start Guide|QuickStart]]
+* [[Binary installation|BinaryInstallation]]
+* [[Compile OpenDTU|CompileOpenDTU]]
+* [[FAQ|FAQ]]
+* [[Builds & Examples|Builds]]
 
 ## Advanced
 
-* [Device Profiles](wiki/DeviceProfiles)
-* [MQTT](wiki/MQTT)
-* [Web API](wiki/WebAPI)
+* [[Device Profiles|DeviceProfiles]]
+* [[MQTT|MQTT]]
+* [[Web API|WebAPI]]
 
 ## Hardware
 
-* [NRF24L01+ Module](wiki/NRF24L01)
-* [CMT2300A Module](wiki/CMT2300A)
-* [Displays](wiki/Displays)
-* [LEDs](wiki/LEDs)
+* [[NRF24L01+ Module|NRF24L01]]
+* [[CMT2300A Module|CMT2300A]]
+* [[Displays|Displays]]
+* [[LEDs|LEDs]]
 
 ## Inverters
