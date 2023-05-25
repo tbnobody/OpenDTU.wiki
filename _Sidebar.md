@@ -22,4 +22,14 @@
 * [[LEDs|LEDs]]
 
 ## Inverters
+
 * [[Inverter Overview|Inverter Overview]]
+
+### HM Series
+
+* [[1 Channel|HM 1 Channels]]
+* [[2 Channel|HM 2 Channels]]
+
+### HMS Series
+
+### HMT Series
