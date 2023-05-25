@@ -1,5 +1,3 @@
-# Compile OpenDTU
-
 ## with Visual Studio Code
 
 * Install [Visual Studio Code](https://code.visualstudio.com/download) (from now named "vscode")
