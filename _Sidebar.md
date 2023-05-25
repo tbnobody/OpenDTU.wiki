@@ -27,14 +27,21 @@
 
 ### HM Series
 
-* [[1 Channel|HM 1 Channels]]
-* [[2 Channel|HM 2 Channels]]
-* [[4 Channel|HM 4 Channels]]
+* [[1 String|HM 1 String]]
+* [[2 Strings|HM 2 Strings]]
+* [[4 Strings|HM 4 Strings]]
 
 ### HMS Series
 
-* [[1 Channel|HMS 1 Channels]]
-* [[2 Channel|HMS 2 Channels]]
-* [[4 Channel|HMS 4 Channels]]
+* [[1 String|HMS 1 String]]
+* [[2 Strings|HMS 2 Strings]]
+* [[4 Strings|HMS 4 Strings]]
 
 ### HMT Series
+
+* [[6 Strings|HMT 6 Strings]]
+
+### 3rd Party Brandings
+
+* [[Solenso|Solenso]]
+* [[TSUN|TSUN]]
