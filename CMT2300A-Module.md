@@ -25,3 +25,18 @@ This list is for your convenience only, the project is not related to any of the
 
 ### EBYTE E49-900M20S
 <img src="https://github.com/tbnobody/OpenDTU/assets/1753222/ee015618-f600-4707-a48b-321dcc4afce7" width="400">
+
+## Pin assignment
+
+The connection pins from the CMT2300A module to the ESP32 module can dynamically configured using [[Device Profiles|Device Profiles]] (prefered method) or at compile time.
+
+| Name in Device Profile | Pin Function | Description | Possible name(s) on PCB |
+| ---------------------- | ------------ | ----------- | -------------------- |
+| sdio | Digital Input/Output | SPI Data Input/Output | SDIO |
+| clk | Digital Input | SPI Clock | SCLK |
+| cs | Digital Input | SPI register accesser | CSB |
+| fcs | Digital Input | SPI FIFO accesser | FCSB |
+| gpio2 | Digital Output | Interrupt pin | GPIO2 |
+| gpio3 | Digital Output | Interrupt pin | GPIO3 |
+|    | Power | Power Supply (1,8V - 3.6V) | VDD, VCC |
+|    | Power | Ground | VSS, GND |
