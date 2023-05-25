@@ -1,4 +1,4 @@
-##  Basics
+## Basics
 
 * [[Quick Start Guide|QuickStart]]
 * [[Binary installation|Binary Installation]]
