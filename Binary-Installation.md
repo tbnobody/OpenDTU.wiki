@@ -5,18 +5,7 @@ Currently there exists only one main firmware file called `opendtu-generic.bin`.
 
 ### Flash all in one .factory.bin file
 
-tbd.
-
-### Flash individual .bin files
-
-For a first installation on an ESP32, download `opendtu-generic.zip`, unpack and use a ESP32 flash tool of your choice (see next chapter) to flash the `.bin` files to the right addresses. 
-
-| Address  | File                   |
-| ---------| ---------------------- |
-| 0x1000   | bootloader.bin         |
-| 0x8000   | partitions.bin         |
-| 0xe000   | boot_app0.bin          |
-| 0x10000  | opendtu-*.bin          |
+For a first installation on an ESP32, download `opendtu-generic.factory.bin` and use a ESP32 flash tool of your choice to flash the `.bin` file to the address `0x0`.
 
 ## Available Flash Tools
 
@@ -27,10 +16,7 @@ Replace the port `/dev/ttyUSB0` for your needs.
 ```bash
 esptool.py --port /dev/ttyUSB0 --chip esp32 --before default_reset --after hard_reset \
   write_flash --flash_mode dout --flash_freq 40m --flash_size detect \
-  0x1000 bootloader.bin \
-  0x8000 partitions.bin \
-  0xe000 boot_app0.bin \
-  0x10000 opendtu-generic.bin
+  0x0 opendtu-generic.factory.bin
 ```
 
 ### Flash with Espressif Flash Download Tool (Windows)
