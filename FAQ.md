@@ -40,7 +40,7 @@ Please also see [#831](/tbnobody/OpenDTU/issues/831), [#727](/tbnobody/OpenDTU/i
 
 ***
 
-### Q: With HMS-2000 the reactive power shows unrealistic value 6.553,5
+### Q: With HMS-1800 or HMS-2000 the reactive power shows unrealistic value 6.553,5
 
 A: This seems to be a issue with inverter Firmware 1.0.14. It contains a calculation mistake. 
 
