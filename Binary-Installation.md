@@ -1,11 +1,20 @@
 The pre-compiled binary files can be found here on the GitHub [Releases Page](https://github.com/tbnobody/OpenDTU/releases) (the right column on the projects start page). 
 Currently there exists only one main firmware file called `opendtu-generic.bin`. This file contains the firmware for the ESP-WROOM32 module. Pre-compiled binaries for other controllers like the ESP32C2 etc. may follow in future.
 
+## Overview of pre-compiled binaries
+
+All pre-compiled binaries require a mandatory [[Device Profile|Device Profiles]]. You have to upload one after flashing the firmware!
+
+| Binary                      | MCU                | Device Profile mandatory | Comment     |
+| --------------------------- | ------------------ | ------------------------ | ----------- |
+| opendtu-generic.bin         | ESP32              | No                       | Deprecated! |
+| opendtu-generic_esp32.bin   | ESP32              | Yes                      |             |
+
 ## Initial flash procedure
 
 ### Flash all in one .factory.bin file
 
-For a first installation on an ESP32, download `opendtu-generic.factory.bin` and use a ESP32 flash tool of your choice to flash the `.bin` file to the address `0x0`.
+For a first installation on an ESP32, download `opendtu-generic*.factory.bin` and use a ESP32 flash tool of your choice to flash the `.bin` file to the address `0x0`.
 
 ## Available Flash Tools
 
@@ -16,7 +25,7 @@ Replace the port `/dev/ttyUSB0` for your needs.
 ```bash
 esptool.py --port /dev/ttyUSB0 --chip esp32 --before default_reset --after hard_reset \
   write_flash --flash_mode dout --flash_freq 40m --flash_size detect \
-  0x0 opendtu-generic.factory.bin
+  0x0 opendtu-generic*.factory.bin
 ```
 
 ### Flash with Espressif Flash Download Tool (Windows)
