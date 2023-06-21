@@ -5,10 +5,12 @@ Currently there exists only one main firmware file called `opendtu-generic.bin`.
 
 All pre-compiled binaries require a mandatory [[Device Profile|Device Profiles]]. You have to upload one after flashing the firmware!
 
-| Binary                      | MCU                | Device Profile mandatory | Comment     |
-| --------------------------- | ------------------ | ------------------------ | ----------- |
-| opendtu-generic.bin         | ESP32              | No                       | Deprecated! |
-| opendtu-generic_esp32.bin   | ESP32              | Yes                      |             |
+| Binary                          | MCU                | Device Profile mandatory | Comment     |
+| ------------------------------- | ------------------ | ------------------------ | ----------- |
+| opendtu-generic.bin             | ESP32              | No                       | Deprecated! |
+| opendtu-generic_esp32.bin       | ESP32              | Yes                      |             |
+| opendtu-generic_esp32s3.bin     | ESP32-S3           | Yes                      | For boards with usb-uart bridge |
+| opendtu-generic_esp32s3_usb.bin | ESP32-S3           | Yes                      | For boards with integrated usb connection |
 
 ## Initial flash procedure
 
