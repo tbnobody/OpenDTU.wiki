@@ -8,7 +8,7 @@
 | Datasheet | [Link](https://hoperf.com/data/upload/portal/20221031/CMT2300A%20Datasheet%20EN-V1.5-202210.pdf) |
 
 ## Description
-The CMT2300A module is a 868MHz RF module. It is important to get a module which supports SPI communication. Currently only the [EBYTE E49-900M20S](https://www.ebyte.com/en/pdf-down.aspx?id=2506) is supported. 
+The CMT2300A module is a 868MHz RF module. It is important to get a module which supports SPI communication. Currently only the [EBYTE E49-900M20S](https://www.ebyte.com/en/pdf-down.aspx?id=2506) is supported as a standalone module, or use the OopenDTUFusion integrated PCB instead. 
 
 The CMT2300A uses 3-Wire half duplex SPI communication. Due to this fact it currently requires a separate SPI bus. If you want to run the CMT2300A module on the same ESP32 as a NRF24L01+ module or a PCD8544 display make sure you get a ESP which supports 2 SPI busses. Currently the SPI bus host is hardcoded to number 2. This may change in future.
 
