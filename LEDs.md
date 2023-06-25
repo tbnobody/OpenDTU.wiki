@@ -10,3 +10,7 @@ These LEDs are already installed on the breakout board from [blinkyparts.com](ht
   * **On** = All inverters reachable &  producing.
   * **Blinking** = All inverters reachable but not producing.
   * **Off** =  At least one inverter is not reachable. Only inverters with polling enabled are considered.
+
+![grafik](https://github.com/tbnobody/OpenDTU/assets/16056973/77c518d6-2ee5-4e30-9996-b0b6f25c03d3)
+
+
