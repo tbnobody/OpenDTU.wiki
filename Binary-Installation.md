@@ -1,22 +1,26 @@
 The pre-compiled binary files can be found here on the GitHub [Releases Page](https://github.com/tbnobody/OpenDTU/releases) (the right column on the projects start page). 
-Currently there exists only one main firmware file called `opendtu-generic.bin`. This file contains the firmware for the ESP-WROOM32 module. Pre-compiled binaries for other controllers like the ESP32C2 etc. may follow in future.
+Currently there are pre-compiled binaries for ESP32 and ESP32-S3 MCUs. Pre-compiled binaries for other controllers like the ESP32-C2 etc. may follow in future.
 
 ## Overview of pre-compiled binaries
 
 All pre-compiled binaries require a mandatory [[Device Profile|Device Profiles]]. You have to upload one after flashing the firmware!
 
-| Binary                          | MCU                | Device Profile mandatory | Comment     |
-| ------------------------------- | ------------------ | ------------------------ | ----------- |
-| opendtu-generic.bin             | ESP32              | No                       | Deprecated! |
-| opendtu-generic_esp32.bin       | ESP32              | Yes                      |             |
-| opendtu-generic_esp32s3.bin     | ESP32-S3           | Yes                      | For boards with usb-uart bridge |
-| opendtu-generic_esp32s3_usb.bin | ESP32-S3           | Yes                      | For boards with integrated usb connection |
+| Binary                                  | MCU                | Device Profile mandatory | First Flash / OTA | Comment     |
+| --------------------------------------- | ------------------ | ------------------------ | ----------------- | ----------- |
+| opendtu-generic.bin                     | ESP32              | No                       | OTA               | Deprecated! |
+| opendtu-generic.factory.bin             | ESP32              | No                       | First Flash       | Deprecated! |
+| opendtu-generic_esp32.bin               | ESP32              | Yes                      | OTA               |             |
+| opendtu-generic_esp32.factory.bin       | ESP32              | Yes                      | First Flash       |             |
+| opendtu-generic_esp32s3.bin             | ESP32-S3           | Yes                      | OTA               | For boards with usb-uart bridge |
+| opendtu-generic_esp32s3.factory.bin     | ESP32-S3           | Yes                      | First Flash       | For boards with usb-uart bridge |
+| opendtu-generic_esp32s3_usb.bin         | ESP32-S3           | Yes                      | OTA               | For boards with integrated usb connection |
+| opendtu-generic_esp32s3_usb.factory.bin | ESP32-S3           | Yes                      | First Flash       | For boards with integrated usb connection |
 
 ## Initial flash procedure
 
 ### Flash all in one .factory.bin file
 
-For a first installation on an ESP32, download `opendtu-generic*.factory.bin` and use a ESP32 flash tool of your choice to flash the `.bin` file to the address `0x0`.
+For a first installation, download `opendtu-generic*.factory.bin` (depending on your MCU) and use a ESP32 flash tool of your choice to flash the `.bin` file to the address `0x0`.
 
 ## Available Flash Tools
 
@@ -36,7 +40,7 @@ esptool.py --port /dev/ttyUSB0 --chip esp32 --before default_reset --after hard_
 
 * On startup, select Chip Type -> "ESP32" / WorkMode -> "Develop"
 * Prepare all settings (see picture). Make sure to uncheck the `DoNotChgBin` option. Otherwise you may get errors like "invalid header".
-* ![image](https://github.com/tbnobody/OpenDTU/assets/1753222/c34723ed-9dfa-40ee-a1c8-4577ca202a76)
+* ![image](https://github.com/tbnobody/OpenDTU/assets/1753222/87ef000e-adc4-4f0a-ac54-a85663ec3ccd)
 * Press "Erase" button on screen. Look into the terminal window, you should see dots appear. Then press  the "Boot" button on the ESP32 board. Wait for "FINISH" to see if flashing/erasing is done.
 * To program, press "Start" on screen, then the "Boot" button.
 * When flashing is complete (FINISH appears) then press the Reset button on the ESP32 board (or powercycle ) to start the OpenDTU application.
