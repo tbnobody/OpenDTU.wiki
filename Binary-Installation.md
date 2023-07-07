@@ -41,8 +41,8 @@ esptool.py --port /dev/ttyUSB0 --chip esp32 --before default_reset --after hard_
 * On startup, select Chip Type -> "ESP32" / WorkMode -> "Develop"
 * Prepare all settings (see picture). Make sure to uncheck the `DoNotChgBin` option. Otherwise you may get errors like "invalid header".
 * ![image](https://github.com/tbnobody/OpenDTU/assets/1753222/87ef000e-adc4-4f0a-ac54-a85663ec3ccd)
-* Press "Erase" button on screen. Look into the terminal window, you should see dots appear. Then press  the "Boot" button on the ESP32 board. Wait for "FINISH" to see if flashing/erasing is done.
-* To program, press "Start" on screen, then the "Boot" button.
+* Press "Erase" button on screen. Look into the terminal window, you should see dots appear. On some boards, the automatic bootloader selection does not work. In this case you have to manually press the "Boot" button on the ESP32 board. Wait for "FINISH" to see if flashing/erasing is done.
+* To program, press "Start" on screen, then the "Boot" button (if required).
 * When flashing is complete (FINISH appears) then press the Reset button on the ESP32 board (or powercycle ) to start the OpenDTU application.
 
 ### Flash with ESP_Flasher (Windows)
