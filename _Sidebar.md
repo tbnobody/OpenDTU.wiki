@@ -19,9 +19,9 @@
 * [[ESP32 Modules|ESP32 Modules]]
 * [[NRF24L01+ Module|NRF24L01 Module]]
 * [[CMT2300A Module|CMT2300A Module]]
-* [[Combined/Integrated Boards|Combined Integrated Boards]]
 * [[Displays|Displays]]
 * [[LEDs|LEDs]]
+* [[Combined/Integrated Boards|Combined Integrated Boards]]
 
 ## Software
 
