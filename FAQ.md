@@ -20,6 +20,12 @@ A: Make sure you reloaded the webinterface after the firmware update. This can b
 
 ***
 
+### Q: After a firmwware does not get a proper IP via DHCP
+
+A: In some cases it is required to perform a power cycle to get it working again.
+
+***
+
 ### Q: A set up inverter does not appear in the live view
 
 A: Double check whether the inverter type in **Settings** --> **Inverter** reflects your type or if it's unknown. If it's unknown it will not appear in the live view and you most likely inserted a invalid serial number.
