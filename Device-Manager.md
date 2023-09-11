@@ -1,3 +1,4 @@
+```
 [
     {
         "name": "Generic NodeMCU 38 pin",
@@ -65,3 +66,4 @@
         }
     }
 ]
+```
