@@ -1,6 +1,6 @@
 To build a generic parser for grid profiles, it is necessary to find grid profiles from many different locations and inverters.
 
-Please extend the following list to support the development. If you have a access to the s-Cloud you could also try to fill the Grid Profile Name. (A possibility to read the grid profile will be added in a soon release)
+Please extend the following list to support the development. If you have a access to the s-Cloud you could also try to fill the Grid Profile Name. (The possibility to read the grid profile has been added in release 23.9.11. See Live Data, socket icon)
 
 | Country | Model     | Grid Profile | Grid Profile Name (optional) | Inverter Firmware Version | Inverter Firmware Creation Date |
 | ------- | --------- | ------------ | ---------------------------- | ------------------------- | ------------------------------- |
