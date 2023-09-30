@@ -3,8 +3,10 @@ To build a generic parser for grid profiles, it is necessary to find grid profil
 Please extend the following list to support the development. If you have a access to the s-Cloud you could also try to fill the Grid Profile Name. (The possibility to read the grid profile has been added in release 23.9.11. See Live Data, socket icon)
 
 Grid Profile detail information from S-Miles Cloud:
-
-[2.0.0 (DE_VDE4105_2018)](https://www.roth-itk.de/download/2.0.0_DE_VDE4105_2018.pdf)
+| Profile | Data |
+| ------- | ---- |
+| 2.0.0_DE_VDE4105_2018 | `[2.0.0 (DE_VDE4105_2018)](https://www.roth-itk.de/download/2.0.0_DE_VDE4105_2018.pdf)` |
+| AT_TOR_Erzeuger_default | `[AT_TOR_Erzeuger_default.pdf](https://github.com/tbnobody/OpenDTU/files/12774306/AT_TOR_Erzeuger_default.pdf)` |
 
 
 | Country | Model     | Grid Profile | Grid Profile Name (optional) | Inverter Firmware Version | Inverter Firmware Creation Date |
