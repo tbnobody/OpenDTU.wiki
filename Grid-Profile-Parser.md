@@ -5,8 +5,8 @@ Please extend the following list to support the development. If you have a acces
 Grid Profile detail information from S-Miles Cloud:
 | Profile | Data |
 | ------- | ---- |
-| 2.0.0_DE_VDE4105_2018 | `[2.0.0 (DE_VDE4105_2018)](https://www.roth-itk.de/download/2.0.0_DE_VDE4105_2018.pdf)` |
-| AT_TOR_Erzeuger_default | `[AT_TOR_Erzeuger_default.pdf](https://github.com/tbnobody/OpenDTU/files/12774306/AT_TOR_Erzeuger_default.pdf)` |
+| 2.0.0_DE_VDE4105_2018 | https://www.roth-itk.de/download/2.0.0_DE_VDE4105_2018.pdf |
+| AT_TOR_Erzeuger_default | https://github.com/tbnobody/OpenDTU/files/12774306/AT_TOR_Erzeuger_default.pdf |
 
 
 | Country | Model     | Grid Profile | Grid Profile Name (optional) | Inverter Firmware Version | Inverter Firmware Creation Date |
