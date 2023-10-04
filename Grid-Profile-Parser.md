@@ -8,6 +8,7 @@ Grid Profile detail information from S-Miles Cloud:
 | 2.0.0_DE_VDE4105_2018 | https://www.roth-itk.de/download/2.0.0_DE_VDE4105_2018.pdf |
 | AT_TOR_Erzeuger_default | https://github.com/tbnobody/OpenDTU/files/12774306/AT_TOR_Erzeuger_default.pdf |
 | EU_EN50438 2.0.4.pdf | https://github.com/tbnobody/OpenDTU/files/12776859/EU_EN50438.2.0.4.pdf |
+| 2.0.0 (CH_NA EEA-NE7–CH2020) | https://dxb.ch/wp-content/uploads/2023/10/GRID_CH_NA-EEA-NE7–CH2020.pdf |
 
 
 | Country | Model     | Grid Profile | Grid Profile Name (optional) | Inverter Firmware Version | Inverter Firmware Creation Date |
