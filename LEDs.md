@@ -1,16 +1,20 @@
-Two LEDs can be controlled with the ESP32. LED1 is operated via pin G25 and LED2 via pin G26.
+On the board with the ESP32 - besides the OLED display - also two green LEDs* are controlled. These LEDs are already installed on the breakout board from [blinkyparts.com](https://shop.blinkyparts.com/de/OpenDTU/).
 
-These LEDs are already installed on the breakout board from [blinkyparts.com](https://shop.blinkyparts.com/de/OpenDTU/).
+* **LED1 (left) for status network**:
+  * **Blinking**: WLAN is connected, but NTP and MQTT (if activated) are not connected.
+  * **On**: WLAN, NTP and MQTT are connected.
+  * **Off**: WLAN is not connected.
+* **LED2 (right) for inverter status**:
+  * **Flashing**: All inverters are reachable, but are not producing.
+  * **On**: All inverters are reachable and producing.
+  * **Off**:  At least one inverter is not reachable. Note: Only inverters with polling enabled are considered.
 
-* **LED1**: LED pin for network indication. 
-  * **Blinking**: WLAN connected but NTP  & MQTT (if enabled) disconnected.
-  * **On**: WLAN, NTP, MQTT connected.
-  * **Off**: Network not connected
-* **LED2**: LED pin for inverter indication.
-  * **On** = All inverters reachable &  producing.
-  * **Blinking** = All inverters reachable but not producing.
-  * **Off** =  At least one inverter is not reachable. Only inverters with polling enabled are considered.
+\* Note on hardware:
+* LED1 is controlled via pin G25.
+* LED2 is controlled via pin G26.
 
-![grafik](https://github.com/tbnobody/OpenDTU/assets/16056973/77c518d6-2ee5-4e30-9996-b0b6f25c03d3)
+![OpenDTU-LEDs-Platine](https://github.com/tbnobody/OpenDTU/assets/16056973/be07ce2a-2ad1-4392-84fa-65c92e076600)
+
+![OpenDTU-LEDs-Gehäuse-Platine](https://github.com/tbnobody/OpenDTU/assets/16056973/6046524d-551f-4505-a881-794e1e7acfdc)
 
 
