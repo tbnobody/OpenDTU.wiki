@@ -38,6 +38,12 @@ A: The yield total value comes directly out of the inverter. (Currently) there i
 
 ***
 
+### Q: Why get the daily yield values sometimes reset to zero at the evening?
+
+A: The values are reset if the inverter restarts. At some (cloudy) evenings it can occur that the brightness fluctuates heavily during the dusk. This could lead to multiple restarts of the inverter and therefor zeros in the production values. A workaround to prevent this behavior is in progress. 
+
+***
+
 ### Q: OpenDTU shows wrong/unrealistic or just missing values
 
 A: This is most likely the case because two DTUs are querying the same inverter. This is a not supported behavior and can lead to unexpected effects. Only one DTU is allowed to query a specific inverter.
