@@ -21,6 +21,8 @@ and a lot of guessing ( static tables, no indicies ( except table_type ) )
 
 https://gist.github.com/noone2k/0b3a116a6f35286abef7199b62a0777a
 
+updated with profile names and crc-check ... should now decode all strings posted here ... btw. only 12 unique strings in this table :)
+
 ***
 
 | Country | Model     | Grid Profile | Grid Profile Name (optional) | Inverter Firmware Version | Inverter Firmware Creation Date |
