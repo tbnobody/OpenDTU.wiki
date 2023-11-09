@@ -5,7 +5,7 @@ On the board with the ESP32 - besides the OLED display - also two green LEDs* ar
   * **On**: WLAN, NTP and MQTT are connected.
   * **Off**: WLAN is not connected.
 * **LED2 (right) for inverter status**:
-  * **Flashing**: All inverters are reachable, but are not producing.
+  * **Blinking**: All inverters are reachable, but are not producing.
   * **On**: All inverters are reachable and producing.
   * **Off**:  At least one inverter is not reachable. Note: Only inverters with polling enabled are considered.
 
