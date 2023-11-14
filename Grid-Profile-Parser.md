@@ -12,6 +12,7 @@ Grid Profile detail information from S-Miles Cloud:
 | 2.0.0. (NL_NEN-EN50549-1_2019) | | |
 | PA_Grid_220V, PA_Grid_120V, IT_CEI0-21, CZ_DSO2023, MF_VFR2019_60Hz, SFS_EN_50549-1:2019, LT_nutarimas_2018_323, NF_EN_50549-1:2019, CN_HKCLP_220V, V01.00.08_PEA (all 2.0.0, except CZ in 2.0.1) | | all names belong to the same grid profile |
 | 2.0.0. (BM_IEEE1547_208V) | | |
+| US_ISO-NE_208V, US_ISO-NE_240V, US_MISO_208V, US_MISO_240V, NA_IEEE1547_208V, NA_IEEE1547_240V | | all names belong to the same grid profile |
 
 
 ***
