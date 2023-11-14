@@ -10,9 +10,9 @@ Grid Profile detail information from S-Miles Cloud:
 | EU_EN50438 2.0.4.pdf | https://github.com/tbnobody/OpenDTU/files/12776859/EU_EN50438.2.0.4.pdf | |
 | 2.0.0 (CH_NA EEA-NE7–CH2020) | https://dxb.ch/wp-content/uploads/2023/10/GRID_CH_NA-EEA-NE7–CH2020.pdf | |
 | 2.0.0. (NL_NEN-EN50549-1_2019) | | |
-| PA_Grid_220V, PA_Grid_120V, IT_CEI0-21, CZ_DSO2023, MF_VFR2019_60Hz, SFS_EN_50549-1:2019, LT_nutarimas_2018_323, NF_EN_50549-1:2019, CN_HKCLP_220V, V01.00.08_PEA (all 2.0.0, except CZ in 2.0.1) | | all names belong to the same grid profile |
+| PA_Grid_220V, PA_Grid_120V, IT_CEI0-21, CZ_DSO2023, MF_VFR2019_60Hz, SFS_EN_50549-1:2019, LT_nutarimas_2018_323, NF_EN_50549-1:2019, CN_HKCLP_220V, V01.00.08_PEA (all 2.0.0, except CZ in 2.0.1) | | all versions supported by the same device |
 | 2.0.0. (BM_IEEE1547_208V) | | |
-| US_ISO-NE_208V, US_ISO-NE_240V, US_MISO_208V, US_MISO_240V, NA_IEEE1547_208V, NA_IEEE1547_240V | | all names belong to the same grid profile |
+| US_ISO-NE_208V, US_ISO-NE_240V, US_MISO_208V, US_MISO_240V, NA_IEEE1547_208V, NA_IEEE1547_240V | |  all versions supported by the same device |
 
 
 ***
