@@ -1,4 +1,4 @@
-From DTU Pro:
+Spain, from DTU Pro:
 
 ES_RD1699 (2.0.0)	-<br>
 H/LVRT		-<br>
@@ -32,7 +32,7 @@ Soft Start Ramp up Rate (RUR_SS)	10 	Rated%/s<br>
 APC Function Activated	1<br>
 
 
-From OpenDTU:<br>
+Spain, from OpenDTU:<br>
 
 10 00 20 00 00 01 08 fc 07 a3 00 0c 09 e2 00 0c 0a 55 00 10 10 00 13 88 12<br>
 c0 00 24 13 ba 00 04 20 00 00 01 30 07 07 08 09 e2 07 a3 13 b0 12 c0 00 32<br>
