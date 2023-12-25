@@ -152,3 +152,50 @@ need more informations ( printout from s-miles cloud )
 | DE | HM-1200 |`0a 00 20 01 00 0c 08 fc 07 a3 00 0f 09 e2 00 1e 06 4a 00 14 0a 55 00 14 0a c8 00 0a 09 e2 10 03 13 88 12 c0 00 14 13 ec 00 14 12 8e 00 05 14 50 00 05 20 00 00 01 30 03 02 58 09 e2 07 a3 13 9c 13 56 40 00 07 d0 00 10 50 01 00 01 13 9c 01 90 00 10 00 00 60 00 00 01 09 e2 0a 5a 02 15 80 01 00 00 08 5b 01 2c 08 b7 09 41 09 9d 01 2c 00 64 90 00 00 00 00 5f b0 00 00 00 01 f4 00 5f 70 02 00 01 27 10 a0 02 00 00 00 00 cb fe 00`| Unknown | 1.0.18 | 2021-12-24 18:21:00 |
 | IT | HMS-1600 | `0a 00 20 01 00 0c 08 fc 07 a3 00 0f 09 e2 00 1e 06 4a 00 14 0a 55 00 14 0a c8 00 0a 09 e2 10 03 13 88 12 c0 00 14 13 ec 00 14 12 8e 00 05 14 50 00 05 20 00 00 01 30 03 02 58 09 e2 07 a3 13 9c 13 56 40 00 07 d0 00 10 50 01 00 01 13 9c 01 90 00 10 00 00 60 00 00 01 09 e2 0a 5a 02 15 80 01 00 00 08 5b 01 2c 08 b7 09 41 09 9d 01 2c 00 64 90 00 00 00 00 5f b0 00 00 00 01 f4 00 5f 70 02 00 01 27 10 a0 02 00 00 00 00 cb fe 00` | Unknown | 1.0.18 | 2022-08-26 20:51:00 |
 | IT | HM-600 | `0a 00 20 01 00 0c 08 fc 07 a3 00 0f 09 e2 00 1e 06 4a 00 14 0a 55 00 14 0a c8 00 0a 09 e2 10 03 13 88 12 c0 00 14 13 ec 00 14 12 8e 00 05 14 50 00 05 20 00 00 01 30 03 02 58 09 e2 07 a3 13 9c 13 56 40 00 07 d0 00 10 50 01 00 01 13 9c 01 90 00 10 00 00 60 00 00 01 09 e2 0a 5a 02 15 80 01 00 00 08 5b 01 2c 08 b7 09 41 09 9d 01 2c 00 64 90 00 00 00 00 5f b0 00 00 00 01 f4 00 5f 70 02 00 01 27 10 a0 02 00 00 00 00 cb fe 00`| Unknown | 1.0.10 | 2021-11-01 08:42:00 |
+
+
+
+
+
+Spain, HM-1500, from DTU Pro:
+
+ES_RD1699 (2.0.0)	-<br>
+H/LVRT		-<br>
+H/LFRT		-<br>
+Islanding Detection (ID)		-<br>
+Reconnection (RT)		-<br>
+Ramp Rates (RR)		-<br>
+Active Power Control (APC)		-<br>
+Nominal Voltage (NV)	230 	V<br>
+Low Voltage 1 (LV1)	195.5 	V<br>
+LV1 Maximum Trip Time (MTT)	1.2 	s<br>
+High Voltage 1 (HV1)	253 	V<br>
+HV1 Maximum Trip Time (MTT)	1.2 	s<br>
+High Voltage 2 (HV2)	264.5 	V<br>
+HV2 Maximum Trip Time (MTT)	0.16 	s<br>
+Nominal Frequency	50 	Hz<br>
+Low Frequency 1 (LF1)	48 	Hz<br>
+LF1 Maximum Trip Time (MTT)	3.6 	s<br>
+High Frequency 1 (HF1)	50.5 	Hz<br>
+HF1 Maximum Trip time (MTT)	0.4 	s<br>
+ID Function Activated	1 	<br>
+Reconnect Time (RT)	180 	s<br>
+Reconnect High Voltage (RHV)	253 	V<br>
+Reconnect Low Voltage (RLV)	195.5 	V<br>
+Reconnect High Frequency (RHF)	50.4 	Hz<br>
+Reconnect Low Frequency (RLF)	48 	Hz<br>
+Short Interruption Reconnect Time (SRT)	5 	s<br>
+Short Interruption Time (SIT)	3 	s<br>
+Normal Ramp up Rate (RUR_NM) 	20 	Rated%/s<br>
+Soft Start Ramp up Rate (RUR_SS)	10 	Rated%/s<br>
+APC Function Activated	1<br>
+
+
+Spain, HM-1500, from OpenDTU:<br>
+
+10 00 20 00 00 01 08 fc 07 a3 00 0c 09 e2 00 0c 0a 55 00 10 10 00 13 88 12<br>
+c0 00 24 13 ba 00 04 20 00 00 01 30 07 07 08 09 e2 07 a3 13 b0 12 c0 00 32<br>
+00 1e 40 00 07 d0 03 e8 70 00 00 01 04 bd 00 00 00 00 00 00 00 00 00 00 00<br>
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00<br>
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00<br>
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
