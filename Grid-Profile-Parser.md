@@ -24,8 +24,8 @@ and a lot of guessing ( static tables, no indicies ( except table_type ) ).
 
 https://gist.github.com/noone2k/0b3a116a6f35286abef7199b62a0777a
 
-updated gist ( 2 profiles added ( 03 01 / 02 00 ( incomplete )))
-need more informations ( printout from s-miles cloud )
+updated gist ( 2 profiles added ( 03 01 = DE_VDE4105_2011 | 2.0.0 | 8
+/ 02 00 ( CA_Rule21_240V | 2.0.2 | 2 ) ) need more informations ( printout from s-miles cloud )
 
 ***
 
