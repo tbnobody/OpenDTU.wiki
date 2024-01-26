@@ -8,19 +8,11 @@
 
 ## Hardware
 
-* [[Displays|Displays]]
 * [[LEDs|LEDs]]
 * [[Combined/Integrated Boards|Combined Integrated Boards]]
 
 ## Software
 
-* [[Live View|Live View]]
-* [[Network Settings|Network Settings]]
-* [[NTP Settings|NTP Settings]]
-* [[MQTT Settings|MQTT Settings]]
-* [[Inverter Settings|Inverter Settings]]
-* [[Security Settings|Security Settings]]
-* [[DTU Settings|DTU Settings]]
 * [[Device-Manager|Device-Manager]]
 * [[Config Management|Config Management]]
 * [[Firmware Upgrade|Firmware Upgrade]]
