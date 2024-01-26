@@ -6,12 +6,6 @@
 * [[Compile OpenDTU|Compile OpenDTU]]
 * [[Builds & Examples|Builds & Examples]]
 
-## Advanced
-
-* [[Device Profiles|Device Profiles]]
-* [[MQTT|MQTT]]
-* [[Web API|Web API]]
-
 ## Hardware
 
 * [[Displays|Displays]]
