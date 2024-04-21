@@ -14,7 +14,6 @@
 ## Software
 
 * [[Device-Manager|Device-Manager]]
-* [[Config Management|Config Management]]
 * [[Firmware Upgrade|Firmware Upgrade]]
 * [[Device Reboot|Device Reboot]]
 * [[Related Software|Related Software]]
