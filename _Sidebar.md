@@ -14,8 +14,6 @@
 ## Software
 
 * [[Device-Manager|Device-Manager]]
-* [[Firmware Upgrade|Firmware Upgrade]]
-* [[Device Reboot|Device Reboot]]
 * [[Related Software|Related Software]]
 
 ## Development
@@ -23,8 +21,6 @@
 * [[Grid Profile Parser|Grid Profile Parser]]
 
 ## Inverters
-
-* [[Inverter Overview|Inverter Overview]]
 
 ### HM Series
 
