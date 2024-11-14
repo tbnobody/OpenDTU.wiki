@@ -34,7 +34,8 @@ There are a handful of country specific Grid Profiles, which all start with an i
 * NL `29`
 * CH `37`
 * FI `3c`
-Komisch dass es bisher keine Profile aus Canada / Mexiko / Südamerika in der Liste gibt.
+
+Strange that there are still no Grid Profiles from Canada / Mexiko / Südamerika in this list.
 
 ***
 
