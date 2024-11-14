@@ -15,6 +15,27 @@ Grid Profile detail information from S-Miles Cloud:
 | US_ISO-NE_208V, US_ISO-NE_240V, US_MISO_208V, US_MISO_240V, NA_IEEE1547_208V, NA_IEEE1547_240V | |  all versions supported by the same device |
 
 
+Here are the most frequent Grid Profiles, there Checksum and a common name from the below list:
+
+* `0a 00 20 01 00 0c 08 fc 07 a3 00 0f 09 e2 00 1e 06 4a 00 14 0a 55 00 14 0a c8 00 0a 09 e2 10 03 13 88 12 c0 00 14 13 ec 00 14 12 8e 00 05 14 50 00 05 20 00 00 01 30 03 02 58 09 e2 07 a3 13 9c 13 56 40 00 07 d0 00 10 50 01 00 01 13 9c 01 90 00 10 00 00 60 00 00 01 09 e2 0a 5a 02 15 80 01 00 00 08 5b 01 2c 08 b7 09 41 09 9d 01 2c 00 64 90 00 00 00 00 5f b0 00 00 00 01 f4 00 5f 70 02 00 01 27 10 a0 02 00 00 00 00 cb fe`	**cb fe**	European - EN 50549-1:2019 2.0.1
+* `03 00 20 00 00 0a 08 fc 07 30 00 1e 0b 3b 00 01 04 0b 00 1e 09 e2 10 00 13 88 12 8e 00 01 14 1e 00 01 20 00 00 01 30 03 02 58 0a c8 07 a3 13 92 12 8e 40 00 07 d0 03 e8 50 08 00 01 13 9c 01 90 00 10 01 f6 13 74 70 02 00 01 27 10 80 00 00 00 08 5b 01 2c 08 b7 09 41 09 9d 01 2c 90 00 00 00 ff a1 b0 00 00 00 01 f4 00 5f a0 02 00 00 00 00 9c 27`	**9c 27**	2.0.0 (DE_VDE4105_2018)
+* `0c 00 20 00 00 0b 08 fc 07 30 00 0f 09 f9 00 01 02 3f 00 32 0a 55 00 08 09 f9 10 00 13 88 12 8e 00 01 14 1e 00 01 20 00 00 01 30 03 02 58 09 cb 07 a3 13 92 12 8e 40 00 07 d0 00 10 50 00 00 01 13 9c 01 90 00 32 60 04 00 01 09 e2 0a 10 08 7e 80 00 00 00 08 44 01 2c 08 a0 09 6f 09 b4 01 2c 90 00 00 00 00 5f b0 00 00 00 01 f4 00 5f 70 02 00 01 27 10 a0 02 00 00 00 00 6e 8b`	**6e 8b**	AT_TOR_Erzeuger_default
+
+Especially the first is currently present on most inverters HM/HMS in Europe and has been reported from the majority of users.
+
+There are a handful of country specific Grid Profiles, which all start with an individual Profile Code:
+
+* EN / EU `0a`
+* US `02`
+* DE `03`
+* AT `0c`
+* FR `0d`
+* PL `12`
+* NL `29`
+* CH `37`
+* FI `3c`
+Komisch dass es bisher keine Profile aus Canada / Mexiko / Südamerika in der Liste gibt.
+
 ***
 
 A simple quick and dirty hoymiles grid profile parser in python. 
