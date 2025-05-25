@@ -302,8 +302,131 @@ HMS-2000-4T
 
 24 01 20 01 00 0b 08 fc 06 4a 00 1b 0a 55 00 32 04 0b 00 14 0a c8 00 0a 09 f9 10 00 13 88 12 8e 00 01 14 1e 00 01 20 00 00 01 30 03 0b b8 09 e2 07 a3 13 8d 12 8e 40 00 07 d0 00 10 50 0f 00 01 13 9c 01 90 00 10 00 00 00 01 01 2c 13 8d 13 83 60 01 00 01 09 cb 09 f9 08 7e 00 96 80 01 00 01 08 72 01 b4 08 b7 09 6f 09 b4 01 b4 02 58 70 02 00 01 27 10 90 00 00 00 00 64 a0 02 00 00 00 00 b0 00 00 00 01 f4 00 5a ba bb
 
+CZ_DSO2023		-
+H/LVRT		-
+Nominal Voltage (NV)	230	V
+Low Voltage 1 (LV1)	161	V
+Maximum Trip Time (MTT)	2.7	s
+High Voltage 1 (HV1)	264.5	V
+Maximum Trip Time (MTT)	5	s
+Low Voltage 2 (LV2)	103.5	V
+Maximum Trip Time (MTT)	0.2	s
+High Voltage 2 (HV2)	276	V
+Maximum Trip Time (MTT)	0.1	s
+10mins Average High Voltage (AHV)	255.3	V
+H/LFRT		-
+Nominal Frequency	50	Hz
+Low Frequency 1 (LF1)	47.5	Hz
+Maximum Trip Time (MTT)	0.1	s
+High Frequency 1 (HF1)	51.5	Hz
+Maximum Trip Time (MTT)	0.1	s
+Islanding Detection (ID)		-
+Function Activated	1	
+Reconnection (RT)		-
+Reconnect Time (RT)	300	s
+Reconnect High Voltage (RHV)	253	V
+Reconnect Low Voltage (RLV)	195.5	V
+Reconnect High Frequency (RHF)	50.05	Hz
+Reconnect Low Frequency (RLF)	47.5	Hz
+Ramp Rates(RR)		-
+Normal Ramp up Rate (RUR_NM)	20	Rated%/s
+Soft Start Ramp up Rate (RUR_SS)	0.16	Rated%/s
+Frequency Watt (FW)		-
+Function Activated	1	
+Start of Frequency Watt Droop (Fstart)	50.2	Hz
+FW Droop Slope (Kpower_Freq)	40	Pn%/Hz
+Recovery Ramp Rate (RRR)	0.16	Pn%/s
+Setting Time (Tr)	0	s
+Hysteresis Activated (HA)	1	
+Recovery Stable Time (RST)	30	s
+Recovery High Frequency (RVHF)	50.05	Hz
+Recovery Low Frequency (RVLF)	49.95	Hz
+Volt Watt (VW)		-
+Function Activated	1	
+Start of Voltage Watt Droop (Vstart)	250.7	V
+End of Voltage Watt Droop (Vend)	255.3	V
+VW Droop Slope (Kpower_Volt)	21.74	Pn%/V
+Setting Time (Tr)	15	s
+Volt Var (VV)		-
+Function Activated	1	
+Voltage Set Point V1	216.2	V
+Reactive Set Point Q1	43.6	%Pn
+Voltage Set Point V2	223.1	V
+Voltage Set Point V3	241.5	V
+Voltage Set Point V4	248.4	V
+Reactive Set Point Q4	43.6	%Pn
+Setting Time (Tr)	60	s
+Active Power Control (APC)		-
+Function Activated	1	
+Power Ramp Rate(PRR)	100	Pn%/s
+Specified Power Factor (SPF)		-
+Function Activated	0	
+Power Factor (PF)	1	Pn%/s
+Reactive Power Control (RPC)		-
+Function Activated	0	
+Reactive Power (VAR)	0	%Sn
+Watt Power Factor (WPF)		-
+Function Activated	0	
+Start of Power of WPF (Pstart)	50	%Pn
+Power Factor at Rated Power (PFRP)	0.9	
+
+--
 CZ_PPDS2020 (1.0.0)
 HMS-2000-4T
 
 24 00 20 00 00 0c 08 fc 07 a3 00 0c 09 e2 00 18 07 a3 00 78 0a 55 00 50 0a c8 00 08 09 e2 10 00 13 88 12 8e 00 04 14 50 00 04 20 00 00 01 30 03 0b b8 09 e2 07 a3 13 8d 12 8e 40 00 07 d0 00 10 50 01 00 01 13 9c 01 90 07 d0 00 00 60 00 00 01 09 cb 09 f9 08 7e 80 00 00 00 08 72 01 2c 08 b7 09 6f 09 b4 01 2c 70 00 00 01 79 a3
+
+CZ_PPDS2020		-
+H/LVRT		-
+Nominal Voltage (NV)	230	V
+Low Voltage 1 (LV1)	195.5	V
+Maximum Trip Time (MTT)	1.2	s
+High Voltage 1 (HV1)	253	V
+Maximum Trip Time (MTT)	2.4	s
+Low Voltage 2 (LV2)	195.5	V
+Maximum Trip Time (MTT)	1.2	s
+High Voltage 2 (HV2)	264.5	V
+Maximum Trip Time (MTT)	0.8	s
+High Voltage 3 (HV3)	276	V
+Maximum Trip Time (MTT)	0.08	s
+10mins Average High Voltage (AHV)	253	V
+H/LFRT		-
+Nominal Frequency	50	Hz
+Low Frequency 1 (LF1)	47.5	Hz
+Maximum Trip Time (MTT)	0.4	s
+High Frequency 1 (HF1)	52	Hz
+Maximum Trip Time (MTT)	0.4	s
+Islanding Detection (ID)		-
+Function Activated	1	
+Reconnection (RT)		-
+Reconnect Time (RT)	300	s
+Reconnect High Voltage (RHV)	253	V
+Reconnect Low Voltage (RLV)	195.5	V
+Reconnect High Frequency (RHF)	50.05	Hz
+Reconnect Low Frequency (RLF)	47.5	Hz
+Ramp Rates(RR)		-
+Normal Ramp up Rate (RUR_NM)	20	Rated%/s
+Soft Start Ramp up Rate (RUR_SS)	0.16	Rated%/s
+Frequency Watt (FW)		-
+Function Activated	1	
+Start of Frequency Watt Droop (Fstart)	50.2	Hz
+FW Droop Slope (Kpower_Freq)	40	Pn%/Hz
+Recovery Ramp Rate (RRR)	20	Pn%/s
+Setting Time (Tr)	0	s
+Volt Watt (VW)		-
+Function Activated	1	
+Start of Voltage Watt Droop (Vstart)	250.7	V
+End of Voltage Watt Droop (Vend)	255.3	V
+VW Droop Slope (Kpower_Volt)	21.74	Pn%/V
+Volt Var (VV)		-
+Function Activated	0	
+Voltage Set Point V1	216.2	V
+Reactive Set Point Q1	30	%Pn
+Voltage Set Point V2	223.1	V
+Voltage Set Point V3	241.5	V
+Voltage Set Point V4	248.4	V
+Reactive Set Point Q4	30	%Pn
+Active Power Control (APC)		-
+Function Activated	1
+
 ---
