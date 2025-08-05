@@ -19,6 +19,7 @@
 ## Development
 
 * [[Grid Profile Parser|Grid Profile Parser]]
+* [[Protocol Hoymiles vs. OpenDTU|Protocol Hoymiles DTU (S‐series) vs. OpenDTU]]
 
 ## Inverters
 
